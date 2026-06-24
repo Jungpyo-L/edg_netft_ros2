@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>edg_netft_ros2</name>
+  <version>1.0.1</version>
+  <description>EDG ROS 2 package for ATI force/torque sensors connected to a Netbox.</description>
+
+  <author email="alexvs@utexas.edu">Alex von Sternberg</author>
+  <author>Derek King</author>
+  <author>Andy Zelenak</author>
+  <maintainer email="andyz@utexas.edu">Andy Zelenak</maintainer>
+  <url type="website">http://wiki.ros.org/netft_utils</url>
+  <license>BSD</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>rosidl_default_generators</buildtool_depend>
+
+  <depend>diagnostic_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>rclcpp</depend>
+  <depend>std_msgs</depend>
+
+  <exec_depend>rosidl_default_runtime</exec_depend>
+
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

@@ -1,0 +1,4 @@
+bool to_filter
+float64 delta_t
+float64 cutoff_frequency
+---

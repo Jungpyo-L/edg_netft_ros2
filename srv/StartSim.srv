@@ -1,0 +1,5 @@
+int32 sim_dim
+int32 sim_type
+float64 sim_slope
+float64 max_force
+---
